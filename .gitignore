@@ -1,0 +1,24 @@
+# --- Python 관련 ---
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# --- 데이터 및 학습 결과 (대용량 파일) ---
+# 데이터셋 폴더 (CIFAR-10 등)
+data/
+dataset/
+
+# 학습 결과 및 통계 데이터 (.pt, .h5 행렬 데이터는 매우 무거움)
+nc_res_pt
+*.txt
+*.pth
+*.pt
+*.h5
+
+# --- IDE 및 OS 관련 ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
